@@ -4,6 +4,7 @@
 I) Pré-requis
 - installer nodejs : https://nodejs.org/fr/download/
 - installer openJSCAD CLI : ouvrir un terminal et y lancer `npm install -g @jscad/cli`
+- installer pdfkit : ouvrir un terminal et y lancer `npm install pdfkit`
 - télécharger depliage_OBJ.zip : https://github.com/gilboonet/auto_flattener/raw/master/depliage_OBJ.zip
 
 
