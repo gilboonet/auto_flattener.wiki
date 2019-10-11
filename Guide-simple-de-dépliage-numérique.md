@@ -6,13 +6,13 @@ I) Pré-requis
 - installer openJSCAD CLI : ouvrir un terminal et y lancer `npm install -g @jscad/cli`
 - installer pdfkit : ouvrir un terminal et y lancer `npm install pdfkit`
 - télécharger depliage_OBJ.zip : https://github.com/gilboonet/auto_flattener/raw/master/depliage_OBJ.zip
-
+- pour Windows, https://github.com/gilboonet/auto_flattener/raw/master/depliage_v8.zip
 
 II) Préparation d'un projet de dépliage
 
 1) Le dossier de travail
-- décompresser depliage_OBJ.zip
-- renommer depliage_OBJ selon votre projet
+- décompresser l'archive .zip dans (ou en créant) le dossier de travail
+
 2) Le modèle 3d
 - Copier le modèle 3d dans le dossier de travail
 - réduire le nombre de triangles du modèles s'il est > 1000 (avec Meshlab, filtre 'quadric edge collapse decimation')
